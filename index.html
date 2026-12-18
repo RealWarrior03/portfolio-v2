@@ -4,266 +4,81 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Henry Krieger</title>
-    <link rel="stylesheet" href="style.css">
+    <meta name="description" content="Henry Krieger – Full-Stack- & iOS-Entwickler in Berlin.">
+    <link rel="stylesheet" href="/style.css">
     <link rel="icon" type="image/svg+xml" href="/favicon.svg">
     <link rel="apple-touch-icon" href="/favicon.svg">
+    <script src="/lang.js"></script>
 </head>
 <body>
-    <nav>
-        <div class="nav-content">
-            <div class="nav-title">Henry Krieger</div>
-            <ul class="nav-links">
-                <li><a href="#apps">Apps</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#contact">Contact</a></li>
-                <li><a href="#archive">Archive</a></li>
-            </ul>
-        </div>
-    </nav>
+    <div class="wrap">
 
-    <section class="hero">
-        <div class="container">
+        <div class="top">
+            <span></span>
+            <div class="lang-switch" role="group" aria-label="Sprache / Language">
+                <button type="button" data-lang="de">DE</button>
+                <span aria-hidden="true">/</span>
+                <button type="button" data-lang="en">EN</button>
+            </div>
+        </div>
+
+        <header class="hero">
+            <img class="avatar" src="/media/henrykrieger.png" alt="Henry Krieger" width="84" height="84">
             <h1>Henry Krieger</h1>
-            <p class="hero-subtitle">Full-Stack Developer</p>
-            <a href="#apps" class="cta-button">See my apps</a>
-        </div>
-    </section>
+            <p class="role">
+                <span lang="de">Full-Stack- &amp; iOS-Entwickler in Berlin</span>
+                <span lang="en">Full-stack &amp; iOS developer in Berlin</span>
+            </p>
+            <p class="bio">
+                <span lang="de">Ich studiere Informatik an der TU Berlin und baue native Apps mit Swift und SwiftUI, dazu Web-Tools und kleine Hardware-Projekte, die ich selbst im Alltag nutze.</span>
+                <span lang="en">I study computer science at TU Berlin and build native apps with Swift and SwiftUI, plus web tools and small hardware projects I use in my own day-to-day.</span>
+            </p>
+        </header>
 
-    <section id="apps">
-        <div class="container">
-            <div class="section-header">
-                <p class="section-eyebrow">Portfolio</p>
-                <h2 class="section-title">Apps</h2>
+        <section>
+            <h2 class="label"><span lang="de">Aktuelle Arbeiten</span><span lang="en">Recent work</span></h2>
+            <div class="list">
+                <a class="item work" href="https://testflight.apple.com/join/nCR4G6eC" target="_blank" rel="noopener">
+                    <span class="main">
+                        <span class="name">Vorrado</span>
+                    </span>
+                    <span class="kind">iOS · TestFlight</span>
+                </a>
+                <a class="item work" href="https://testflight.apple.com/join/H6pnygnQ" target="_blank" rel="noopener">
+                    <span class="main">
+                        <span class="name">Bloom</span>
+                    </span>
+                    <span class="kind">iOS · TestFlight</span>
+                </a>
+                <a class="item work" href="https://apps.apple.com/de/app/trick-counting-point-tracker/id1604458593" target="_blank" rel="noopener">
+                    <span class="main">
+                        <span class="name">Trick Counting</span>
+                    </span>
+                    <span class="kind">iOS · App Store</span>
+                </a>
             </div>
-            <div class="cards-grid">
-                <div class="card fade-in">
-                    <img class="card-icon" src="./media/trickcounting_icon.png">
-                    <h3>Trick Counting - Point Tracker</h3>
-                    <p>Play Trick Counting without pen and paper and automatic calculations.</p>
-                    <a href="https://apps.apple.com/de/app/trick-counting-point-tracker/id1604458593?l=en-GB" class="card-link app-status available">
-                        <svg class="btn-icon" viewBox="0 0 384 512" fill="currentColor" aria-hidden="true"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>
-                        App Store</a>
-                </div>
-                <div class="card fade-in">
-                    <img class="card-icon" src="./media/bloom_icon.png">
-                    <h3>Bloom - Tampon Tracker</h3>
-                    <p>Your personal tampon timer. Safe. Discreet. Always with you.</p>
-                    <a href="https://testflight.apple.com/join/H6pnygnQ" class="card-link app-status available">
-                        <svg class="btn-icon btn-icon-rotor" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 12C7.5 8 8 3 12 2 13.5 6 13 9.5 12 12Z"/><path d="M12 12C7.5 8 8 3 12 2 13.5 6 13 9.5 12 12Z" transform="rotate(120 12 12)"/><path d="M12 12C7.5 8 8 3 12 2 13.5 6 13 9.5 12 12Z" transform="rotate(240 12 12)"/><circle cx="12" cy="12" r="1.8"/></svg>
-                        TestFlight</a>
-                </div>
-                <div class="card fade-in" hidden>
-                    <img class="card-icon" src="./media/nemus_icon.png">
-                    <h3>Nemus: Game Tracker</h3>
-                    <p>more soon</p>
-                    <a href="#" class="card-link app-status coming-soon">
-                        <svg class="btn-icon btn-icon-rotor" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 12C7.5 8 8 3 12 2 13.5 6 13 9.5 12 12Z"/><path d="M12 12C7.5 8 8 3 12 2 13.5 6 13 9.5 12 12Z" transform="rotate(120 12 12)"/><path d="M12 12C7.5 8 8 3 12 2 13.5 6 13 9.5 12 12Z" transform="rotate(240 12 12)"/><circle cx="12" cy="12" r="1.8"/></svg>
-                        TestFlight</a>
-                </div>
-                <div class="card fade-in">
-                    <img class="card-icon" src="./media/spoolmancompanion_icon.png">
-                    <h3>Spoolman Companion</h3>
-                    <p>Manage your filament spools efficiently.</p>
-                    <a href="https://testflight.apple.com/join/hHv7GQmv" class="card-link app-status available">
-                        <svg class="btn-icon btn-icon-rotor" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 12C7.5 8 8 3 12 2 13.5 6 13 9.5 12 12Z"/><path d="M12 12C7.5 8 8 3 12 2 13.5 6 13 9.5 12 12Z" transform="rotate(120 12 12)"/><path d="M12 12C7.5 8 8 3 12 2 13.5 6 13 9.5 12 12Z" transform="rotate(240 12 12)"/><circle cx="12" cy="12" r="1.8"/></svg>
-                        TestFlight</a>
-                </div>
-                <div class="card fade-in" hidden>
-                    <img class="card-icon" src="./media/pinboard_icon.png">
-                    <h3>Pinboard</h3>
-                    <p>more soon</p>
-                    <a href="#" class="card-link app-status coming-soon">
-                        <svg class="btn-icon btn-icon-rotor" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 12C7.5 8 8 3 12 2 13.5 6 13 9.5 12 12Z"/><path d="M12 12C7.5 8 8 3 12 2 13.5 6 13 9.5 12 12Z" transform="rotate(120 12 12)"/><path d="M12 12C7.5 8 8 3 12 2 13.5 6 13 9.5 12 12Z" transform="rotate(240 12 12)"/><circle cx="12" cy="12" r="1.8"/></svg>
-                        TestFlight</a>
-                </div>
-                <div class="card fade-in">
-                    <img class="card-icon" src="./media/roadhousefinder_icon.png">
-                    <h3>Roadhouse Finder</h3>
-                    <p>Find the perfect roadhouse for your next adventure.</p>
-                    <a href="https://testflight.apple.com/join/pAKDeSSI" class="card-link app-status coming-soon">
-                        <svg class="btn-icon btn-icon-rotor" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 12C7.5 8 8 3 12 2 13.5 6 13 9.5 12 12Z"/><path d="M12 12C7.5 8 8 3 12 2 13.5 6 13 9.5 12 12Z" transform="rotate(120 12 12)"/><path d="M12 12C7.5 8 8 3 12 2 13.5 6 13 9.5 12 12Z" transform="rotate(240 12 12)"/><circle cx="12" cy="12" r="1.8"/></svg>
-                        TestFlight</a>
-                </div>
-                <div class="card fade-in" hidden>
-                    <!-- <img class="card-icon" src="./media/subtrackrcompanion_icon.png"> -->
-                    <h3>Subtrackr Companion</h3>
-                    <p>more soon</p>
-                    <a href="#" class="card-link app-status coming-soon">
-                        <svg class="btn-icon btn-icon-rotor" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 12C7.5 8 8 3 12 2 13.5 6 13 9.5 12 12Z"/><path d="M12 12C7.5 8 8 3 12 2 13.5 6 13 9.5 12 12Z" transform="rotate(120 12 12)"/><path d="M12 12C7.5 8 8 3 12 2 13.5 6 13 9.5 12 12Z" transform="rotate(240 12 12)"/><circle cx="12" cy="12" r="1.8"/></svg>
-                        TestFlight</a>
-                </div>
-                <div class="card fade-in" hidden>
-                    <!-- <img class="card-icon" src="./media/stube_icon.png"> -->
-                    <h3>Stube</h3>
-                    <p>more soon</p>
-                    <a href="#" class="card-link app-status coming-soon">
-                        <svg class="btn-icon btn-icon-rotor" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 12C7.5 8 8 3 12 2 13.5 6 13 9.5 12 12Z"/><path d="M12 12C7.5 8 8 3 12 2 13.5 6 13 9.5 12 12Z" transform="rotate(120 12 12)"/><path d="M12 12C7.5 8 8 3 12 2 13.5 6 13 9.5 12 12Z" transform="rotate(240 12 12)"/><circle cx="12" cy="12" r="1.8"/></svg>
-                        TestFlight</a>
-                </div>
-            </div>
-        </div>
-    </section>
+        </section>
 
-    <section id="projects">
-        <div class="container">
-            <div class="section-header">
-                <p class="section-eyebrow">Portfolio</p>
-                <h2 class="section-title">Projects</h2>
-            </div>
-            <div class="projects-grid">
-                <div class="project-item fade-in">
-                    <h3>bambu-dashboard</h3>
-                    <p>Self-hosted LAN dashboard for Bambu Lab 3D printers.</p>
-                    <a href="" target="_blank" class="project-link active">View on GitHub</a>
-                </div>
-                <div class="project-item fade-in">
-                    <h3>Libry</h3>
-                    <p>An AI-engineered library for managing and displaying book collections.</p>
-                    <a href="https://github.com/realwarrior03/henrys-library" target="_blank" class="project-link active">View on GitHub</a>
-                </div>
-                <div class="project-item fade-in">
-                    <h3>ArduDice</h3>
-                    <p>The open-source Arduino-based digital dice</p>
-                    <a href="https://github.com/realwarrior03/ArduDice" target="_blank" class="project-link active">View on GitHub</a>
-                </div>
-                <div class="project-item fade-in" hidden>
-                    <h3>Fortbildungen-rewritten</h3>
-                    <p>A comprehensive webpage for managing trainings at your company. All based on your company's active direcory.</p>
-                    <a href="#" class="project-link coming-soon">Soon on GitHub</a>
-                </div>
-                <div class="project-item fade-in" hidden>
-                    <h3>Kopfbogen-v2026</h3>
-                    <p>A modern webpage for managing your company's letterheads.</p>
-                    <a href="#" class="project-link coming-soon">Soon on GitHub</a>
-                </div>
+        <nav class="links" aria-label="Links">
+            <a class="icon" href="mailto:hello@henrykrieger.com" aria-label="E-Mail">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5A1.5 1.5 0 0 1 4.5 4h15A1.5 1.5 0 0 1 21 5.5v.4l-9 5.6-9-5.6v-.4Zm0 2.75V18.5A1.5 1.5 0 0 0 4.5 20h15a1.5 1.5 0 0 0 1.5-1.5V8.25l-8.47 5.27a1 1 0 0 1-1.06 0L3 8.25Z"/></svg>
+            </a>
+            <a class="icon" href="https://github.com/realwarrior03" target="_blank" rel="noopener" aria-label="GitHub">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.5 9.5 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>
+            </a>
+            <a class="icon" href="https://linkedin.com/in/henrykrieger" target="_blank" rel="noopener" aria-label="LinkedIn">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h16a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1Zm2.2 7.3V18h2.5v-7.7H6.2Zm1.25-3.9a1.45 1.45 0 1 0 0 2.9 1.45 1.45 0 0 0 0-2.9ZM10.6 10.3V18h2.5v-4c0-1.05.2-2.07 1.5-2.07 1.28 0 1.3 1.2 1.3 2.14V18h2.5v-4.4c0-2.16-.47-3.82-2.98-3.82-1.2 0-2.02.66-2.35 1.29h-.04v-1.07H10.6Z"/></svg>
+            </a>
+            <a class="primary" href="/resume"><span lang="de">Lebenslauf</span><span lang="en">Resume</span> <span class="arrow" aria-hidden="true">→</span></a>
+        </nav>
 
-            </div>
-        </div>
-    </section>
-
-    <section id="skills">
-        <div class="container">
-            <div class="section-header">
-                <p class="section-eyebrow">Expertise</p>
-                <h2 class="section-title">Skills & Technologies</h2>
-            </div>
-            <div class="skills-container">
-                <div class="skill-pill">Swift</div>
-                <div class="skill-pill">SwiftUI</div>
-                <div class="skill-pill">Python</div>
-                <div class="skill-pill">Java</div>
-                <div class="skill-pill">HTML & CSS</div>
-                <div class="skill-pill">JavaScript</div>
-                <div class="skill-pill">Node.js</div>
-                <div class="skill-pill">Vue.js</div>
-                <div class="skill-pill">Git</div>
-                <div class="skill-pill">REST APIs</div>
-                <div class="skill-pill">SQL</div>
-                <div class="skill-pill">Docker</div>
-            </div>
-            <div class="skills-container" id="skills-container"></div>
-        </div>
-    </section>
-
-    <section id="contact">
-        <div class="container">
-            <div class="section-header" style="text-align: center;">
-                <p class="section-eyebrow">Get in touch</p>
-                <h2 class="section-title">Let's work together</h2>
-            </div>
-            <div class="contact-grid">
-                <div class="contact-item">
-                    <h3>Email</h3>
-                    <a href="mailto:hello@henrykrieger.com">hello@henrykrieger.com</a>
-                </div>
-                <div class="contact-item">
-                    <h3>LinkedIn</h3>
-                    <a href="https://linkedin.com/in/henrykrieger" target="_blank">View Profile</a>
-                </div>
-                <div class="contact-item">
-                    <h3>GitHub</h3>
-                    <a href="https://github.com/realwarrior03" target="_blank">@realwarrior03</a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="archive">
-        <div class="container">
-            <div class="section-header">
-                <p class="section-eyebrow">Archive</p>
-                <h2 class="section-title">Past Projects & Apps</h2>
-            </div>
-            <div class="archive-grid">
-                <div class="archive-item fade-in">
-                    <h3>University Wizard</h3>
-                    <p>Manage your university life with ease.</p>
-                    <a class="archive-link deprecated">Deprecated</a>
-                </div>
-                <div class="archive-item fade-in">
-                    <h3>HLG-KAIFU App</h3>
-                    <p>A school planner for HLG and KaiFU.</p>
-                    <a class="archive-link deprecated">Deprecated</a>
-                </div>
-                <div class="archive-item fade-in">
-                    <h3>Serenity</h3>
-                    <p>A python script enabling the usage of OpenAIs Dall-E via the API</p>
-                    <a class="archive-link deprecated">Deprecated</a>
-                </div>
-                <div class="archive-item fade-in">
-                    <h3>Equinox</h3>
-                    <p>A simple webpage for keeping an overview of your certificate expiry dates.</p>
-                    <a class="archive-link deprecated">Deprecated</a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <footer>
-        <div class="container">
-            <p>© 2026 Henry Krieger. All rights reserved.</p>
-            <div class="footer-links">
-                <a href="./impressum.html">Impressum</a>
-                <a href="./datenschutz.html">Datenschutz</a>
-            </div>
-        </div>
-    </footer>
-
-    <script>
-        // Smooth scroll
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
-                e.preventDefault();
-                const target = document.querySelector(this.getAttribute('href'));
-                if (target) {
-                    const offsetTop = target.offsetTop - 44;
-                    window.scrollTo({
-                        top: offsetTop,
-                        behavior: 'smooth'
-                    });
-                }
-            });
-        });
-
-        // Intersection Observer for fade-in animations
-        const observerOptions = {
-            threshold: 0.1,
-            rootMargin: '0px 0px -50px 0px'
-        };
-
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add('visible');
-                    observer.unobserve(entry.target);
-                }
-            });
-        }, observerOptions);
-
-        document.querySelectorAll('.fade-in').forEach(element => {
-            observer.observe(element);
-        });
-    </script>
+        <footer class="foot">
+            <span>© 2026 Henry Krieger</span>
+            <span class="foot-nav">
+                <a href="/impressum">Impressum</a>
+                <a href="/datenschutz"><span lang="de">Datenschutz</span><span lang="en">Privacy</span></a>
+            </span>
+        </footer>
+    </div>
 </body>
 </html>
