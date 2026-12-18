@@ -4,183 +4,93 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Henry Krieger</title>
-    <meta name="description" content="Henry Krieger – Full-Stack- & iOS-Entwickler. Lebenslauf, Apps und Projekte.">
-    <link rel="stylesheet" href="style.css">
+    <meta name="description" content="Henry Krieger – Full-Stack- & iOS-Entwickler in Berlin.">
+    <link rel="stylesheet" href="/style.css">
     <link rel="icon" type="image/svg+xml" href="/favicon.svg">
     <link rel="apple-touch-icon" href="/favicon.svg">
-    <script>
-        // Sprache vor dem ersten Rendern setzen (gespeicherte Wahl, sonst Browsersprache)
-        (function () {
-            var lang;
-            try { lang = localStorage.getItem('lang'); } catch (e) {}
-            if (lang !== 'de' && lang !== 'en') {
-                lang = (navigator.language || 'de').toLowerCase().indexOf('de') === 0 ? 'de' : 'en';
-            }
-            document.documentElement.lang = lang;
-        })();
-    </script>
+    <script src="/lang.js"></script>
 </head>
-<body class="cv">
-    <div class="page">
+<body>
+    <div class="wrap">
 
-        <div class="lang-switch" role="group" aria-label="Sprache / Language">
-            <button type="button" data-lang="de">DE</button>
-            <button type="button" data-lang="en">EN</button>
+        <div class="top">
+            <span></span>
+            <div class="lang-switch" role="group" aria-label="Sprache / Language">
+                <button type="button" data-lang="de">DE</button>
+                <span aria-hidden="true">/</span>
+                <button type="button" data-lang="en">EN</button>
+            </div>
         </div>
 
-        <header class="intro">
-            <img class="photo" src="./media/henrykrieger.png" alt="Henry Krieger" width="132" height="132">
-            <div class="intro-text">
-                <h1>Henry Krieger</h1>
-                <p class="role">
-                    <span lang="de">Full-Stack- &amp; iOS-Entwickler</span>
-                    <span lang="en">Full-stack &amp; iOS developer</span>
-                </p>
-                <p class="bio">
-                    <span lang="de">Ich entwickle native iOS-Apps mit Swift und SwiftUI und baue Web-Tools, die ich selbst im Alltag nutze. Hier findest du meinen Werdegang und eine Auswahl meiner Arbeiten.</span>
-                    <span lang="en">I build native iOS apps with Swift and SwiftUI, and web tools I use in my own day-to-day. Here you’ll find my background and a selection of my work.</span>
-                </p>
-                <p class="contact">
-                    <a href="mailto:hello@henrykrieger.com">hello@henrykrieger.com</a>
-                    <a href="https://linkedin.com/in/henrykrieger" target="_blank" rel="noopener">LinkedIn</a>
-                    <a href="https://github.com/realwarrior03" target="_blank" rel="noopener">GitHub</a>
-                </p>
-            </div>
+        <header class="hero">
+            <img class="avatar" src="/media/henrykrieger.png" alt="Henry Krieger" width="84" height="84">
+            <h1>Henry Krieger</h1>
+            <p class="role">
+                <span lang="de">Full-Stack- &amp; iOS-Entwickler in Berlin</span>
+                <span lang="en">Full-stack &amp; iOS developer in Berlin</span>
+            </p>
+            <p class="bio">
+                <span lang="de">Ich studiere Informatik an der TU Berlin und baue native Apps mit Swift und SwiftUI, dazu Web-Tools und kleine Hardware-Projekte, die ich selbst im Alltag nutze.</span>
+                <span lang="en">I study computer science at TU Berlin and build native apps with Swift and SwiftUI, plus web tools and small hardware projects I use in my own day-to-day.</span>
+            </p>
         </header>
 
         <section>
-            <h2><span lang="de">Berufserfahrung</span><span lang="en">Experience</span></h2>
-            <div class="row">
-                <div class="meta"><span lang="de">2022 – heute</span><span lang="en">2022 – present</span></div>
-                <div class="body">
-                    <div class="title"><span lang="de">Werkstudent IT</span><span lang="en">Working student IT</span></div>
-                    <div class="sub"><span lang="de">Theodor-Wenzel-Werk e.V., Berlin</span><span lang="en">Theodor-Wenzel-Werk e.V., Berlin</span></div>
-                    <p>
-                        <span lang="de">[Ein bis zwei Sätze zu Aufgaben und Ergebnissen.]</span>
-                        <span lang="en">[One or two sentences on responsibilities and results.]</span>
-                    </p>
-                </div>
-            </div>
-
-            <h2><span lang="de">Ausbildung</span><span lang="en">Education</span></h2>
-            <div class="row">
-                <div class="meta">2021 – 2027</div>
-                <div class="body">
-                    <div class="title"><span lang="de">Informatik B.Sc.</span><span lang="en">Computer science B.Sc.</span></div>
-                    <div class="sub"><span lang="de">TU Berlin</span><span lang="en">TU Berlin</span></div>
-                </div>
-            </div>
-            <div class="row">
-                <div class="meta">– 2021</div>
-                <div class="body">
-                    <div class="title"><span lang="de">Abitur</span><span lang="en">High school diploma</span></div>
-                    <div class="sub"><span lang="de">Helene-Lange-Gymnasium</span><span lang="en">Helene-Lange-Gymnasium</span></div>
-                </div>
-            </div>
-        </section>
-
-        <section id="apps">
-            <h2>Apps</h2>
-            <div class="row app">
-                <div class="meta">App Store</div>
-                <div class="body">
-                    <img class="app-icon" src="./media/icons/trickcounting.png" alt="" width="52" height="52">
-                    <div>
-                        <a class="title" href="https://apps.apple.com/de/app/trick-counting-point-tracker/id1604458593" target="_blank" rel="noopener">Trick Counting</a>
-                        <div class="sub">
-                            <span lang="de">Punkte zählen ohne Stift und Papier, mit automatischer Berechnung.</span>
-                            <span lang="en">Keep score without pen and paper, with automatic calculations.</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="row app">
-                <div class="meta">TestFlight</div>
-                <div class="body">
-                    <img class="app-icon" src="./media/icons/bloom.png" alt="" width="52" height="52">
-                    <div>
-                        <a class="title" href="https://testflight.apple.com/join/H6pnygnQ" target="_blank" rel="noopener">Bloom</a>
-                        <div class="sub">
-                            <span lang="de">Persönlicher Tampon-Timer. Sicher, diskret, immer dabei.</span>
-                            <span lang="en">Your personal tampon timer. Safe, discreet, always with you.</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="row app">
-                <div class="meta">TestFlight</div>
-                <div class="body">
-                    <img class="app-icon" src="./media/icons/spoolmancompanion.png" alt="" width="52" height="52">
-                    <div>
-                        <a class="title" href="https://testflight.apple.com/join/hHv7GQmv" target="_blank" rel="noopener">Spoolman Companion</a>
-                        <div class="sub">
-                            <span lang="de">Filamentspulen effizient verwalten.</span>
-                            <span lang="en">Manage your filament spools efficiently.</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <h2><span lang="de">Projekte</span><span lang="en">Projects</span></h2>
-            <div class="row">
-                <div class="meta">GitHub</div>
-                <div class="body">
-                    <a class="title" href="https://github.com/realwarrior03/ArduDice" target="_blank" rel="noopener">ArduDice</a>
-                    <span class="sub"> · <span lang="de">Open-Source-Würfel auf Arduino-Basis.</span><span lang="en">The open-source Arduino-based digital dice.</span></span>
-                </div>
-            </div>
-            <div class="row" hidden>
-                <div class="meta">GitHub</div>
-                <div class="body"><span class="title">Fortbildungen-rewritten</span><span class="sub"> · A comprehensive webpage for managing trainings at your company.</span></div>
-            </div>
-            <div class="row" hidden>
-                <div class="meta">GitHub</div>
-                <div class="body"><span class="title">Kopfbogen-v2026</span><span class="sub"> · A modern webpage for managing your company's letterheads.</span></div>
+            <h2 class="label"><span lang="de">Aktuelle Arbeiten</span><span lang="en">Recent work</span></h2>
+            <div class="list">
+                <a class="item work" href="https://testflight.apple.com/join/H6pnygnQ" target="_blank" rel="noopener">
+                    <span class="main">
+                        <span class="name">Bloom</span>
+                        <span class="sub">
+                            <span lang="de">Persönlicher Tampon-Timer, sicher und diskret.</span>
+                            <span lang="en">A personal tampon timer, safe and discreet.</span>
+                        </span>
+                    </span>
+                    <span class="kind">iOS · TestFlight</span>
+                </a>
+                <a class="item work" href="https://apps.apple.com/de/app/trick-counting-point-tracker/id1604458593" target="_blank" rel="noopener">
+                    <span class="main">
+                        <span class="name">Trick Counting</span>
+                        <span class="sub">
+                            <span lang="de">Punkte zählen ohne Stift und Papier.</span>
+                            <span lang="en">Keep score without pen and paper.</span>
+                        </span>
+                    </span>
+                    <span class="kind">iOS · App Store</span>
+                </a>
+                <a class="item work" href="https://github.com/realwarrior03/ArduDice" target="_blank" rel="noopener">
+                    <span class="main">
+                        <span class="name">ArduDice</span>
+                        <span class="sub">
+                            <span lang="de">Open-Source-Würfel auf Arduino-Basis.</span>
+                            <span lang="en">An open-source Arduino dice.</span>
+                        </span>
+                    </span>
+                    <span class="kind">Arduino · GitHub</span>
+                </a>
             </div>
         </section>
 
-        <section>
-            <h2><span lang="de">Kenntnisse</span><span lang="en">Skills</span></h2>
-            <div class="row">
-                <div class="meta">iOS</div>
-                <div class="body">Swift, SwiftUI</div>
-            </div>
-            <div class="row">
-                <div class="meta">Web</div>
-                <div class="body">HTML &amp; CSS, JavaScript, Node.js, Vue.js</div>
-            </div>
-            <div class="row">
-                <div class="meta"><span lang="de">Backend &amp; Tools</span><span lang="en">Backend &amp; tools</span></div>
-                <div class="body">Python, Java, SQL, REST APIs, Docker, Git</div>
-            </div>
-        </section>
+        <nav class="links" aria-label="Links">
+            <a class="icon" href="mailto:hello@henrykrieger.com" aria-label="E-Mail">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5A1.5 1.5 0 0 1 4.5 4h15A1.5 1.5 0 0 1 21 5.5v.4l-9 5.6-9-5.6v-.4Zm0 2.75V18.5A1.5 1.5 0 0 0 4.5 20h15a1.5 1.5 0 0 0 1.5-1.5V8.25l-8.47 5.27a1 1 0 0 1-1.06 0L3 8.25Z"/></svg>
+            </a>
+            <a class="icon" href="https://github.com/realwarrior03" target="_blank" rel="noopener" aria-label="GitHub">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.5 9.5 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>
+            </a>
+            <a class="icon" href="https://linkedin.com/in/henrykrieger" target="_blank" rel="noopener" aria-label="LinkedIn">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h16a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1Zm2.2 7.3V18h2.5v-7.7H6.2Zm1.25-3.9a1.45 1.45 0 1 0 0 2.9 1.45 1.45 0 0 0 0-2.9ZM10.6 10.3V18h2.5v-4c0-1.05.2-2.07 1.5-2.07 1.28 0 1.3 1.2 1.3 2.14V18h2.5v-4.4c0-2.16-.47-3.82-2.98-3.82-1.2 0-2.02.66-2.35 1.29h-.04v-1.07H10.6Z"/></svg>
+            </a>
+            <a class="primary" href="/resume"><span lang="de">Lebenslauf</span><span lang="en">Resume</span> <span class="arrow" aria-hidden="true">→</span></a>
+        </nav>
 
-        <footer class="page-footer">
+        <footer class="foot">
             <span>© 2026 Henry Krieger</span>
-            <span class="footer-nav">
+            <span class="foot-nav">
                 <a href="/impressum">Impressum</a>
                 <a href="/datenschutz"><span lang="de">Datenschutz</span><span lang="en">Privacy</span></a>
             </span>
         </footer>
     </div>
-
-    <script>
-        (function () {
-            var buttons = document.querySelectorAll('.lang-switch button');
-            function apply(lang) {
-                document.documentElement.lang = lang;
-                buttons.forEach(function (b) {
-                    b.setAttribute('aria-pressed', String(b.dataset.lang === lang));
-                });
-            }
-            buttons.forEach(function (b) {
-                b.addEventListener('click', function () {
-                    apply(b.dataset.lang);
-                    try { localStorage.setItem('lang', b.dataset.lang); } catch (e) {}
-                });
-            });
-            apply(document.documentElement.lang);
-        })();
-    </script>
 </body>
 </html>
