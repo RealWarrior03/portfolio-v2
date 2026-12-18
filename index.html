@@ -4,266 +4,246 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Henry Krieger</title>
+    <meta name="description" content="Henry Krieger – Full-Stack- & iOS-Entwickler. Lebenslauf, Apps und Projekte.">
     <link rel="stylesheet" href="style.css">
     <link rel="icon" type="image/svg+xml" href="/favicon.svg">
     <link rel="apple-touch-icon" href="/favicon.svg">
+    <script>
+        // Sprache vor dem ersten Rendern setzen (gespeicherte Wahl, sonst Browsersprache)
+        (function () {
+            var lang;
+            try { lang = localStorage.getItem('lang'); } catch (e) {}
+            if (lang !== 'de' && lang !== 'en') {
+                lang = (navigator.language || 'de').toLowerCase().indexOf('de') === 0 ? 'de' : 'en';
+            }
+            document.documentElement.lang = lang;
+        })();
+    </script>
 </head>
-<body>
-    <nav>
-        <div class="nav-content">
-            <div class="nav-title">Henry Krieger</div>
-            <ul class="nav-links">
-                <li><a href="#apps">Apps</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#contact">Contact</a></li>
-                <li><a href="#archive">Archive</a></li>
-            </ul>
+<body class="cv">
+    <div class="page">
+
+        <div class="lang-switch" role="group" aria-label="Sprache / Language">
+            <button type="button" data-lang="de">DE</button>
+            <button type="button" data-lang="en">EN</button>
         </div>
-    </nav>
 
-    <section class="hero">
-        <div class="container">
-            <h1>Henry Krieger</h1>
-            <p class="hero-subtitle">Full-Stack Developer</p>
-            <a href="#apps" class="cta-button">See my apps</a>
-        </div>
-    </section>
-
-    <section id="apps">
-        <div class="container">
-            <div class="section-header">
-                <p class="section-eyebrow">Portfolio</p>
-                <h2 class="section-title">Apps</h2>
-            </div>
-            <div class="cards-grid">
-                <div class="card fade-in">
-                    <img class="card-icon" src="./media/trickcounting_icon.png">
-                    <h3>Trick Counting - Point Tracker</h3>
-                    <p>Play Trick Counting without pen and paper and automatic calculations.</p>
-                    <a href="https://apps.apple.com/de/app/trick-counting-point-tracker/id1604458593?l=en-GB" class="card-link app-status available">
-                        <svg class="btn-icon" viewBox="0 0 384 512" fill="currentColor" aria-hidden="true"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>
-                        App Store</a>
-                </div>
-                <div class="card fade-in">
-                    <img class="card-icon" src="./media/bloom_icon.png">
-                    <h3>Bloom - Tampon Tracker</h3>
-                    <p>Your personal tampon timer. Safe. Discreet. Always with you.</p>
-                    <a href="https://testflight.apple.com/join/H6pnygnQ" class="card-link app-status available">
-                        <svg class="btn-icon btn-icon-rotor" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 12C7.5 8 8 3 12 2 13.5 6 13 9.5 12 12Z"/><path d="M12 12C7.5 8 8 3 12 2 13.5 6 13 9.5 12 12Z" transform="rotate(120 12 12)"/><path d="M12 12C7.5 8 8 3 12 2 13.5 6 13 9.5 12 12Z" transform="rotate(240 12 12)"/><circle cx="12" cy="12" r="1.8"/></svg>
-                        TestFlight</a>
-                </div>
-                <div class="card fade-in" hidden>
-                    <img class="card-icon" src="./media/nemus_icon.png">
-                    <h3>Nemus: Game Tracker</h3>
-                    <p>more soon</p>
-                    <a href="#" class="card-link app-status coming-soon">
-                        <svg class="btn-icon btn-icon-rotor" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 12C7.5 8 8 3 12 2 13.5 6 13 9.5 12 12Z"/><path d="M12 12C7.5 8 8 3 12 2 13.5 6 13 9.5 12 12Z" transform="rotate(120 12 12)"/><path d="M12 12C7.5 8 8 3 12 2 13.5 6 13 9.5 12 12Z" transform="rotate(240 12 12)"/><circle cx="12" cy="12" r="1.8"/></svg>
-                        TestFlight</a>
-                </div>
-                <div class="card fade-in">
-                    <img class="card-icon" src="./media/spoolmancompanion_icon.png">
-                    <h3>Spoolman Companion</h3>
-                    <p>Manage your filament spools efficiently.</p>
-                    <a href="https://testflight.apple.com/join/hHv7GQmv" class="card-link app-status available">
-                        <svg class="btn-icon btn-icon-rotor" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 12C7.5 8 8 3 12 2 13.5 6 13 9.5 12 12Z"/><path d="M12 12C7.5 8 8 3 12 2 13.5 6 13 9.5 12 12Z" transform="rotate(120 12 12)"/><path d="M12 12C7.5 8 8 3 12 2 13.5 6 13 9.5 12 12Z" transform="rotate(240 12 12)"/><circle cx="12" cy="12" r="1.8"/></svg>
-                        TestFlight</a>
-                </div>
-                <div class="card fade-in" hidden>
-                    <img class="card-icon" src="./media/pinboard_icon.png">
-                    <h3>Pinboard</h3>
-                    <p>more soon</p>
-                    <a href="#" class="card-link app-status coming-soon">
-                        <svg class="btn-icon btn-icon-rotor" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 12C7.5 8 8 3 12 2 13.5 6 13 9.5 12 12Z"/><path d="M12 12C7.5 8 8 3 12 2 13.5 6 13 9.5 12 12Z" transform="rotate(120 12 12)"/><path d="M12 12C7.5 8 8 3 12 2 13.5 6 13 9.5 12 12Z" transform="rotate(240 12 12)"/><circle cx="12" cy="12" r="1.8"/></svg>
-                        TestFlight</a>
-                </div>
-                <div class="card fade-in">
-                    <img class="card-icon" src="./media/roadhousefinder_icon.png">
-                    <h3>Roadhouse Finder</h3>
-                    <p>Find the perfect roadhouse for your next adventure.</p>
-                    <a href="https://testflight.apple.com/join/pAKDeSSI" class="card-link app-status coming-soon">
-                        <svg class="btn-icon btn-icon-rotor" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 12C7.5 8 8 3 12 2 13.5 6 13 9.5 12 12Z"/><path d="M12 12C7.5 8 8 3 12 2 13.5 6 13 9.5 12 12Z" transform="rotate(120 12 12)"/><path d="M12 12C7.5 8 8 3 12 2 13.5 6 13 9.5 12 12Z" transform="rotate(240 12 12)"/><circle cx="12" cy="12" r="1.8"/></svg>
-                        TestFlight</a>
-                </div>
-                <div class="card fade-in" hidden>
-                    <!-- <img class="card-icon" src="./media/subtrackrcompanion_icon.png"> -->
-                    <h3>Subtrackr Companion</h3>
-                    <p>more soon</p>
-                    <a href="#" class="card-link app-status coming-soon">
-                        <svg class="btn-icon btn-icon-rotor" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 12C7.5 8 8 3 12 2 13.5 6 13 9.5 12 12Z"/><path d="M12 12C7.5 8 8 3 12 2 13.5 6 13 9.5 12 12Z" transform="rotate(120 12 12)"/><path d="M12 12C7.5 8 8 3 12 2 13.5 6 13 9.5 12 12Z" transform="rotate(240 12 12)"/><circle cx="12" cy="12" r="1.8"/></svg>
-                        TestFlight</a>
-                </div>
-                <div class="card fade-in" hidden>
-                    <!-- <img class="card-icon" src="./media/stube_icon.png"> -->
-                    <h3>Stube</h3>
-                    <p>more soon</p>
-                    <a href="#" class="card-link app-status coming-soon">
-                        <svg class="btn-icon btn-icon-rotor" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 12C7.5 8 8 3 12 2 13.5 6 13 9.5 12 12Z"/><path d="M12 12C7.5 8 8 3 12 2 13.5 6 13 9.5 12 12Z" transform="rotate(120 12 12)"/><path d="M12 12C7.5 8 8 3 12 2 13.5 6 13 9.5 12 12Z" transform="rotate(240 12 12)"/><circle cx="12" cy="12" r="1.8"/></svg>
-                        TestFlight</a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="projects">
-        <div class="container">
-            <div class="section-header">
-                <p class="section-eyebrow">Portfolio</p>
-                <h2 class="section-title">Projects</h2>
-            </div>
-            <div class="projects-grid">
-                <div class="project-item fade-in">
-                    <h3>bambu-dashboard</h3>
-                    <p>Self-hosted LAN dashboard for Bambu Lab 3D printers.</p>
-                    <a href="" target="_blank" class="project-link active">View on GitHub</a>
-                </div>
-                <div class="project-item fade-in">
-                    <h3>Libry</h3>
-                    <p>An AI-engineered library for managing and displaying book collections.</p>
-                    <a href="https://github.com/realwarrior03/henrys-library" target="_blank" class="project-link active">View on GitHub</a>
-                </div>
-                <div class="project-item fade-in">
-                    <h3>ArduDice</h3>
-                    <p>The open-source Arduino-based digital dice</p>
-                    <a href="https://github.com/realwarrior03/ArduDice" target="_blank" class="project-link active">View on GitHub</a>
-                </div>
-                <div class="project-item fade-in" hidden>
-                    <h3>Fortbildungen-rewritten</h3>
-                    <p>A comprehensive webpage for managing trainings at your company. All based on your company's active direcory.</p>
-                    <a href="#" class="project-link coming-soon">Soon on GitHub</a>
-                </div>
-                <div class="project-item fade-in" hidden>
-                    <h3>Kopfbogen-v2026</h3>
-                    <p>A modern webpage for managing your company's letterheads.</p>
-                    <a href="#" class="project-link coming-soon">Soon on GitHub</a>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <section id="skills">
-        <div class="container">
-            <div class="section-header">
-                <p class="section-eyebrow">Expertise</p>
-                <h2 class="section-title">Skills & Technologies</h2>
-            </div>
-            <div class="skills-container">
-                <div class="skill-pill">Swift</div>
-                <div class="skill-pill">SwiftUI</div>
-                <div class="skill-pill">Python</div>
-                <div class="skill-pill">Java</div>
-                <div class="skill-pill">HTML & CSS</div>
-                <div class="skill-pill">JavaScript</div>
-                <div class="skill-pill">Node.js</div>
-                <div class="skill-pill">Vue.js</div>
-                <div class="skill-pill">Git</div>
-                <div class="skill-pill">REST APIs</div>
-                <div class="skill-pill">SQL</div>
-                <div class="skill-pill">Docker</div>
-            </div>
-            <div class="skills-container" id="skills-container"></div>
-        </div>
-    </section>
-
-    <section id="contact">
-        <div class="container">
-            <div class="section-header" style="text-align: center;">
-                <p class="section-eyebrow">Get in touch</p>
-                <h2 class="section-title">Let's work together</h2>
-            </div>
-            <div class="contact-grid">
-                <div class="contact-item">
-                    <h3>Email</h3>
+        <header class="intro">
+            <img class="photo" src="./media/henrykrieger.png" alt="Henry Krieger" width="132" height="132">
+            <div class="intro-text">
+                <h1>Henry Krieger</h1>
+                <p class="role">
+                    <span lang="de">Full-Stack- &amp; iOS-Entwickler</span>
+                    <span lang="en">Full-stack &amp; iOS developer</span>
+                </p>
+                <p class="bio">
+                    <span lang="de">Ich entwickle native iOS-Apps mit Swift und SwiftUI und baue Web-Tools, die ich selbst im Alltag nutze. Hier findest du meinen Werdegang und eine Auswahl meiner Arbeiten.</span>
+                    <span lang="en">I build native iOS apps with Swift and SwiftUI, and web tools I use in my own day-to-day. Here you’ll find my background and a selection of my work.</span>
+                </p>
+                <p class="contact">
                     <a href="mailto:hello@henrykrieger.com">hello@henrykrieger.com</a>
-                </div>
-                <div class="contact-item">
-                    <h3>LinkedIn</h3>
-                    <a href="https://linkedin.com/in/henrykrieger" target="_blank">View Profile</a>
-                </div>
-                <div class="contact-item">
-                    <h3>GitHub</h3>
-                    <a href="https://github.com/realwarrior03" target="_blank">@realwarrior03</a>
-                </div>
+                    <a href="https://linkedin.com/in/henrykrieger" target="_blank" rel="noopener">LinkedIn</a>
+                    <a href="https://github.com/realwarrior03" target="_blank" rel="noopener">GitHub</a>
+                </p>
             </div>
-        </div>
-    </section>
+        </header>
 
-    <section id="archive">
-        <div class="container">
-            <div class="section-header">
-                <p class="section-eyebrow">Archive</p>
-                <h2 class="section-title">Past Projects & Apps</h2>
-            </div>
-            <div class="archive-grid">
-                <div class="archive-item fade-in">
-                    <h3>University Wizard</h3>
-                    <p>Manage your university life with ease.</p>
-                    <a class="archive-link deprecated">Deprecated</a>
-                </div>
-                <div class="archive-item fade-in">
-                    <h3>HLG-KAIFU App</h3>
-                    <p>A school planner for HLG and KaiFU.</p>
-                    <a class="archive-link deprecated">Deprecated</a>
-                </div>
-                <div class="archive-item fade-in">
-                    <h3>Serenity</h3>
-                    <p>A python script enabling the usage of OpenAIs Dall-E via the API</p>
-                    <a class="archive-link deprecated">Deprecated</a>
-                </div>
-                <div class="archive-item fade-in">
-                    <h3>Equinox</h3>
-                    <p>A simple webpage for keeping an overview of your certificate expiry dates.</p>
-                    <a class="archive-link deprecated">Deprecated</a>
+        <!-- TODO: Platzhalter durch echte Stationen ersetzen -->
+        <section>
+            <h2><span lang="de">Berufserfahrung</span><span lang="en">Experience</span></h2>
+            <div class="row">
+                <div class="meta"><span lang="de">2024 – heute</span><span lang="en">2024 – present</span></div>
+                <div class="body">
+                    <div class="title"><span lang="de">[Position]</span><span lang="en">[Role]</span></div>
+                    <div class="sub"><span lang="de">[Unternehmen], [Ort]</span><span lang="en">[Company], [City]</span></div>
+                    <p>
+                        <span lang="de">[Ein bis zwei Sätze zu Aufgaben und Ergebnissen.]</span>
+                        <span lang="en">[One or two sentences on responsibilities and results.]</span>
+                    </p>
                 </div>
             </div>
-        </div>
-    </section>
+            <div class="row">
+                <div class="meta">2021 – 2024</div>
+                <div class="body">
+                    <div class="title"><span lang="de">[Position]</span><span lang="en">[Role]</span></div>
+                    <div class="sub"><span lang="de">[Unternehmen], [Ort]</span><span lang="en">[Company], [City]</span></div>
+                    <p>
+                        <span lang="de">[Ein bis zwei Sätze zu Aufgaben und Ergebnissen.]</span>
+                        <span lang="en">[One or two sentences on responsibilities and results.]</span>
+                    </p>
+                </div>
+            </div>
 
-    <footer>
-        <div class="container">
-            <p>© 2026 Henry Krieger. All rights reserved.</p>
-            <div class="footer-links">
+            <h2><span lang="de">Ausbildung</span><span lang="en">Education</span></h2>
+            <div class="row">
+                <div class="meta">2020 – 2024</div>
+                <div class="body">
+                    <div class="title"><span lang="de">[Studiengang, Abschluss]</span><span lang="en">[Degree, programme]</span></div>
+                    <div class="sub"><span lang="de">[Hochschule]</span><span lang="en">[University]</span></div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="meta">– 2020</div>
+                <div class="body">
+                    <div class="title"><span lang="de">[Schulabschluss]</span><span lang="en">[School diploma]</span></div>
+                    <div class="sub"><span lang="de">[Schule]</span><span lang="en">[School]</span></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="apps">
+            <h2>Apps</h2>
+            <div class="row app">
+                <div class="meta">App Store</div>
+                <div class="body">
+                    <img class="app-icon" src="./media/icons/trickcounting.png" alt="" width="52" height="52">
+                    <div>
+                        <a class="title" href="https://apps.apple.com/de/app/trick-counting-point-tracker/id1604458593" target="_blank" rel="noopener">Trick Counting</a>
+                        <div class="sub">
+                            <span lang="de">Punkte zählen ohne Stift und Papier, mit automatischer Berechnung.</span>
+                            <span lang="en">Keep score without pen and paper, with automatic calculations.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row app">
+                <div class="meta">TestFlight</div>
+                <div class="body">
+                    <img class="app-icon" src="./media/icons/bloom.png" alt="" width="52" height="52">
+                    <div>
+                        <a class="title" href="https://testflight.apple.com/join/H6pnygnQ" target="_blank" rel="noopener">Bloom</a>
+                        <div class="sub">
+                            <span lang="de">Persönlicher Tampon-Timer. Sicher, diskret, immer dabei.</span>
+                            <span lang="en">Your personal tampon timer. Safe, discreet, always with you.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row app">
+                <div class="meta">TestFlight</div>
+                <div class="body">
+                    <img class="app-icon" src="./media/icons/spoolmancompanion.png" alt="" width="52" height="52">
+                    <div>
+                        <a class="title" href="https://testflight.apple.com/join/hHv7GQmv" target="_blank" rel="noopener">Spoolman Companion</a>
+                        <div class="sub">
+                            <span lang="de">Filamentspulen effizient verwalten.</span>
+                            <span lang="en">Manage your filament spools efficiently.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row app">
+                <div class="meta">TestFlight</div>
+                <div class="body">
+                    <img class="app-icon" src="./media/icons/roadhousefinder.png" alt="" width="52" height="52">
+                    <div>
+                        <a class="title" href="https://testflight.apple.com/join/pAKDeSSI" target="_blank" rel="noopener">Roadhouse Finder</a>
+                        <div class="sub">
+                            <span lang="de">Das passende Roadhouse für die nächste Tour finden.</span>
+                            <span lang="en">Find the right roadhouse for your next adventure.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Noch nicht veröffentlicht: Nemus, Pinboard, Subtrackr Companion, Stube -->
+            <div class="row app" hidden>
+                <div class="meta">TestFlight</div>
+                <div class="body">
+                    <img class="app-icon" src="./media/nemus_icon.png" alt="" width="52" height="52">
+                    <div><span class="title">Nemus: Game Tracker</span><div class="sub">more soon</div></div>
+                </div>
+            </div>
+            <div class="row app" hidden>
+                <div class="meta">TestFlight</div>
+                <div class="body">
+                    <img class="app-icon" src="./media/pinboard_icon.png" alt="" width="52" height="52">
+                    <div><span class="title">Pinboard</span><div class="sub">more soon</div></div>
+                </div>
+            </div>
+            <div class="row app" hidden>
+                <div class="meta">TestFlight</div>
+                <div class="body"><div><span class="title">Subtrackr Companion</span><div class="sub">more soon</div></div></div>
+            </div>
+            <div class="row app" hidden>
+                <div class="meta">TestFlight</div>
+                <div class="body"><div><span class="title">Stube</span><div class="sub">more soon</div></div></div>
+            </div>
+
+            <h2><span lang="de">Projekte</span><span lang="en">Projects</span></h2>
+            <div class="row">
+                <div class="meta">GitHub</div>
+                <div class="body">
+                    <!-- TODO: Repo-Link für bambu-dashboard eintragen -->
+                    <a class="title" href="https://github.com/realwarrior03" target="_blank" rel="noopener">bambu-dashboard</a>
+                    <span class="sub"> · <span lang="de">Selbst gehostetes LAN-Dashboard für Bambu-Lab-3D-Drucker.</span><span lang="en">Self-hosted LAN dashboard for Bambu Lab 3D printers.</span></span>
+                </div>
+            </div>
+            <div class="row">
+                <div class="meta">GitHub</div>
+                <div class="body">
+                    <a class="title" href="https://github.com/realwarrior03/henrys-library" target="_blank" rel="noopener">Libry</a>
+                    <span class="sub"> · <span lang="de">Bibliothek zum Verwalten und Präsentieren von Büchersammlungen.</span><span lang="en">A library for managing and displaying book collections.</span></span>
+                </div>
+            </div>
+            <div class="row">
+                <div class="meta">GitHub</div>
+                <div class="body">
+                    <a class="title" href="https://github.com/realwarrior03/ArduDice" target="_blank" rel="noopener">ArduDice</a>
+                    <span class="sub"> · <span lang="de">Open-Source-Würfel auf Arduino-Basis.</span><span lang="en">The open-source Arduino-based digital dice.</span></span>
+                </div>
+            </div>
+            <div class="row" hidden>
+                <div class="meta">GitHub</div>
+                <div class="body"><span class="title">Fortbildungen-rewritten</span><span class="sub"> · A comprehensive webpage for managing trainings at your company.</span></div>
+            </div>
+            <div class="row" hidden>
+                <div class="meta">GitHub</div>
+                <div class="body"><span class="title">Kopfbogen-v2026</span><span class="sub"> · A modern webpage for managing your company's letterheads.</span></div>
+            </div>
+        </section>
+
+        <section>
+            <h2><span lang="de">Kenntnisse</span><span lang="en">Skills</span></h2>
+            <div class="row">
+                <div class="meta">iOS</div>
+                <div class="body">Swift, SwiftUI</div>
+            </div>
+            <div class="row">
+                <div class="meta">Web</div>
+                <div class="body">HTML &amp; CSS, JavaScript, Node.js, Vue.js</div>
+            </div>
+            <div class="row">
+                <div class="meta"><span lang="de">Backend &amp; Tools</span><span lang="en">Backend &amp; tools</span></div>
+                <div class="body">Python, Java, SQL, REST APIs, Docker, Git</div>
+            </div>
+        </section>
+
+        <footer class="page-footer">
+            <span>© 2026 Henry Krieger</span>
+            <span class="footer-nav">
                 <a href="./impressum.html">Impressum</a>
-                <a href="./datenschutz.html">Datenschutz</a>
-            </div>
-        </div>
-    </footer>
+                <a href="./datenschutz.html"><span lang="de">Datenschutz</span><span lang="en">Privacy</span></a>
+            </span>
+        </footer>
+    </div>
 
     <script>
-        // Smooth scroll
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
-                e.preventDefault();
-                const target = document.querySelector(this.getAttribute('href'));
-                if (target) {
-                    const offsetTop = target.offsetTop - 44;
-                    window.scrollTo({
-                        top: offsetTop,
-                        behavior: 'smooth'
-                    });
-                }
+        (function () {
+            var buttons = document.querySelectorAll('.lang-switch button');
+            function apply(lang) {
+                document.documentElement.lang = lang;
+                buttons.forEach(function (b) {
+                    b.setAttribute('aria-pressed', String(b.dataset.lang === lang));
+                });
+            }
+            buttons.forEach(function (b) {
+                b.addEventListener('click', function () {
+                    apply(b.dataset.lang);
+                    try { localStorage.setItem('lang', b.dataset.lang); } catch (e) {}
+                });
             });
-        });
-
-        // Intersection Observer for fade-in animations
-        const observerOptions = {
-            threshold: 0.1,
-            rootMargin: '0px 0px -50px 0px'
-        };
-
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add('visible');
-                    observer.unobserve(entry.target);
-                }
-            });
-        }, observerOptions);
-
-        document.querySelectorAll('.fade-in').forEach(element => {
-            observer.observe(element);
-        });
+            apply(document.documentElement.lang);
+        })();
     </script>
 </body>
 </html>
