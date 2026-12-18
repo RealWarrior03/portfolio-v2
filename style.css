@@ -236,6 +236,32 @@ h2 {
     color: var(--mute);
 }
 
+/* 404-Seite */
+.not-found {
+    padding-top: clamp(64px, 14vh, 160px);
+}
+
+.not-found .error-code {
+    margin: 0 0 12px;
+    font-size: 15px;
+    color: var(--mute);
+    font-variant-numeric: tabular-nums;
+}
+
+.not-found h1 {
+    margin: 0;
+    font-size: clamp(40px, 8vw, 52px);
+    line-height: 1.05;
+}
+
+.not-found .contact {
+    margin-bottom: 64px;
+}
+
+.not-found .page-footer {
+    border-top: 1px solid var(--line);
+}
+
 @media print {
     .lang-switch {
         display: none;

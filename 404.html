@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+    <title>Seite nicht gefunden – Henry Krieger</title>
+    <!-- Absolute Pfade: diese Seite wird unter beliebigen URLs ausgeliefert -->
+    <link rel="stylesheet" href="/style.css">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="apple-touch-icon" href="/favicon.svg">
+    <script>
+        (function () {
+            var lang;
+            try { lang = localStorage.getItem('lang'); } catch (e) {}
+            if (lang !== 'de' && lang !== 'en') {
+                lang = (navigator.language || 'de').toLowerCase().indexOf('de') === 0 ? 'de' : 'en';
+            }
+            document.documentElement.lang = lang;
+        })();
+    </script>
+</head>
+<body class="cv">
+    <div class="page not-found">
+        <p class="error-code">404</p>
+        <h1>
+            <span lang="de">Seite nicht gefunden</span>
+            <span lang="en">Page not found</span>
+        </h1>
+        <p class="bio">
+            <span lang="de">Die angeforderte Seite gibt es nicht oder nicht mehr. Vielleicht hat sich die Adresse geändert.</span>
+            <span lang="en">The page you’re looking for doesn’t exist or has moved.</span>
+        </p>
+        <p class="contact">
+            <a href="/"><span lang="de">Zur Startseite</span><span lang="en">Back to the homepage</span></a>
+            <a href="mailto:hello@henrykrieger.com">hello@henrykrieger.com</a>
+        </p>
+
+        <footer class="page-footer">
+            <span>© 2026 Henry Krieger</span>
+            <span class="footer-nav">
+                <a href="/impressum">Impressum</a>
+                <a href="/datenschutz"><span lang="de">Datenschutz</span><span lang="en">Privacy</span></a>
+            </span>
+        </footer>
+    </div>
+</body>
+</html>
